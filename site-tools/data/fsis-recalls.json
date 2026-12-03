@@ -1,5 +1,19 @@
 [
  {
+  "num": "029-2026",
+  "date": "2026-12-02",
+  "firm": "Century Packing Corp.",
+  "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China",
+  "product": "• 5oz (142g) pouches of BRUSHY CREEK Hot Chicken Vienna Sausage in Chicken Broth and expiration dates of 10DEC2027, 19MAY2028, 22JUN2028, 22JUL2028, and 23JUL2028 on the product. ; • 5oz (142g) pouches of BRUSHY CREEK Chicken Vienna Sausage in Chicken Broth and an expiration date listed as 11DEC2027 on the product. ; • 5oz (142g) cans of AMERICAN VALLEY Chicken Vienna Sausage in Chicken Broth and expiration dates listed as (DD/MM/YR) 10/12/2028, 11/12/2028, 19/05/2029, 22/07/2029, 23/07/2029 on the can. ; • 5oz (142g) cans of AMERICAN GARDEN Chicken Vienna sausage in Chicken Broth and expiration dates listed as (DD/MM/YR) 10/12/2027, 18/05/2028, 19/05/2028, and 22/06/2028 on the can.",
+  "reason": "Import Violation Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China WASHINGTON, Dec. 02, 2026 – Century Packing Corp, a firm in Las Piedras, Puerto Rico, is recalling approximately 184,175 pounds of chicken vienna sausage in chicken broth because it contains chicken powder that was produced in an establishment in the People’s Republic of China, that is not eligible to export poultry products to the United States, the U.S. Department of Agriculture’s Food Safety and Inspection Service (FSIS) announced today. The following products that are subject to recall were produced on various dates between December 10, 2025, and July 23, 2026 [ view labels ]: 5oz (142g) p",
+  "reason_short": "Import Violation",
+  "class": "Class I",
+  "type": "Active Recall",
+  "dist": "Maryland; Missouri; Texas",
+  "code": "",
+  "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible"
+ },
+ {
   "num": "028-2026",
   "date": "2026-11-22",
   "firm": "Brett Anthony Foods",
