@@ -1,5 +1,19 @@
 [
  {
+  "num": "PHA-120222025-001",
+  "date": "2026-12-04",
+  "firm": "Amylu Foods, LLC",
+  "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
+  "product": "• 12-oz. plastic vacuum-sealed packages with a cardboard label containing “SAUSAGES BY amylu ORGANIC Chicken Sausages Sweet Italian” and “USE OR FREEZE BY: 02/04/2027” printed on the plastic packaging.",
+  "reason": "Misbranding; Unreported Allergens FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens WASHINGTON, Dec. 4, 2026 – The U.S. Department of Agriculture’s Food Safety and Inspection Service (FSIS) is issuing a public health alert for ready-to-eat (RTE) sweet Italian chicken sausage product due to misbranding and undeclared allergens. The product labeled as sweet Italian chicken sausage may actually contain roasted garlic and asiago chicken sausage, which contains milk, a known allergen, which is not declared on the product label. A recall was not requested because the products are no longer available for purchase. The RTE product labeled as sweet Italian chicken sausage that may con",
+  "reason_short": "Misbranding; Unreported Allergens",
+  "class": "Public Health Alert",
+  "type": "Public Health Alert",
+  "dist": "North Carolina",
+  "code": "",
+  "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-sweet-italian-chicken-sausage-product-due"
+ },
+ {
   "num": "029-2026",
   "date": "2026-12-02",
   "firm": "Century Packing Corp.",
