@@ -1,5 +1,19 @@
 [
  {
+  "num": "030-2026",
+  "date": "2026-12-24",
+  "firm": "Woodridge 31 Copacking Company LLC",
+  "title": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product Due To Possible Foreign Matter Contamination",
+  "product": "• 31-oz. cardboard box packages containing “CHICAGO’s Home Run Inn PREMIUM PIZZERIA SAUSAGE & UNCURED PEPPERONI CLASSIC PIZZA” with UPC “0-31205-05100-9,” lot code “1ABB,” best by date “MAY 05 2027,” and all time stamps printed on the side of the packagi",
+  "reason": "Product Contamination Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product Due To Possible Foreign Matter Contamination WASHINGTON, Dec. 24, 2026 – Woodridge 31 Copacking Company LLC, doing business as Home Run Inn Pizza, a Woodridge, Ill., establishment, is recalling approximately 55,103 pounds of a frozen, not ready-to-eat (NRTE) sausage and pepperoni pizza product that may be contaminated with foreign material, specifically orange plastic, the U.S. Department of Agriculture’s Food Safety and Inspection Service (FSIS) announced today. The frozen NRTE sausage and pepperoni pizza item was produced on October 7, 2026. The following product is subject to recall [ view labels ]: 31-oz. cardboard box packages conta",
+  "reason_short": "Product Contamination",
+  "class": "Class I",
+  "type": "Active Recall",
+  "dist": "Colorado; Illinois; Minnesota; North Carolina; South Carolina",
+  "code": "EST. 18498",
+  "url": "https://www.fsis.usda.gov/recalls-alerts/woodridge-31-copacking-company-llc-home-run-inn-pizza-recalls-frozen-sausage-and"
+ },
+ {
   "num": "PHA-12222026-01",
   "date": "2026-12-22",
   "firm": "",
@@ -166,33 +180,5 @@
   "dist": "Arizona; California; Colorado; Florida; Illinois; Kentucky; Minnesota; Texas",
   "code": "",
   "url": "https://www.fsis.usda.gov/recalls-alerts/inexport-logistics-llc-recalls-ineligible-pork-cracklings-products-imported-republic"
- },
- {
-  "num": "024-2026",
-  "date": "2026-09-25",
-  "firm": "",
-  "title": "Sempio Food Services Inc. Recalls Ready-To-Eat Chicken Stew Products Imported Without the Benefit of Import Reinspection",
-  "product": "Cardboard boxes containing pouches of 31.75-oz (900 g) “Sempio Korean Ginseng CHICKEN STEW CLASSIC” ; Cardboard boxes containing pouches of 31.75-oz (900 g) “Sempio Korean Ginseng CHICKEN STEW RICH”",
-  "reason": "Import Violation Sempio Food Services Inc. Recalls Ready-To-Eat Chicken Stew Products Imported Without the Benefit of Import Reinspection WASHINGTON, Sept. 25, 2026 – Sempio Food Services Inc., located in Cerritos, Calif., is recalling approximately 4,596 pounds of ready-to-eat chicken stew products that were imported from the Republic of Korea without the benefit of import reinspection into the United States, the U.S. Department of Agriculture’s Food Safety and Inspection Service (FSIS) announced today. The chicken stew products were produced on March 30, 2026, and have best-by date of September 29, 2027. The following products are subject to recall [ view labels ]: Cardboard boxes containing pouches of 31.75-oz (900 g) “Sempio",
-  "reason_short": "Import Violation",
-  "class": "Class I",
-  "type": "Closed Recall",
-  "dist": "Florida; Georgia; Illinois; Maryland; New Jersey; New York; Pennsylvania; Virginia",
-  "code": "",
-  "url": "https://www.fsis.usda.gov/recalls-alerts/sempio-food-services-inc--recalls-ready-eat-chicken-stew-products-imported-without"
- },
- {
-  "num": "023-2026",
-  "date": "2026-09-25",
-  "firm": "Fontanini Foods, LLC",
-  "title": "Fontanini Foods LLC Recalls Raw, Frozen Pork Sausage Products Due to Possible Foreign Matter Contamination",
-  "product": "10-lb. cardboard box cases containing “Fontanini PORK SAUSAGE LINKS” with “ITEM 393” printed on the box and “PACKED ON 06/23/2026” printed on the shipping label.",
-  "reason": "Product Contamination Fontanini Foods LLC Recalls Raw, Frozen Pork Sausage Products Due to Possible Foreign Matter Contamination WASHINGTON, Sept. 25, 2026 – Fontanini Foods LLC, a McCook, Ill., establishment, is recalling approximately 2,320 pounds of raw, frozen pork breakfast sausage products that may be contaminated with foreign material, specifically clear, hard plastic, the U.S. Department of Agriculture’s Food Safety and Inspection Service (FSIS) announced today. The raw, frozen pork breakfast sausage items were produced on June 23, 2026. The following products are subject to recall [ view labels ]: 10-lb. cardboard box cases containing “Fontanini PORK SAUSAGE LINKS” with “ITEM 393” printed on the box and “PACKED",
-  "reason_short": "Product Contamination",
-  "class": "Class I",
-  "type": "Closed Recall",
-  "dist": "California; Florida; Michigan; Nevada",
-  "code": "EST. 6944",
-  "url": "https://www.fsis.usda.gov/recalls-alerts/fontanini-foods-llc-recalls-raw-frozen-pork-sausage-products-due-possible-foreign"
  }
 ]
